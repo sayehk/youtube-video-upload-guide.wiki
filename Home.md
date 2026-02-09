@@ -5,7 +5,7 @@
 Read time:5-8 minutes
 
 # Table of content:
-[what is YouTube](# what is YouTube)
+[what is YouTube](#what-is-YouTube)
 
 [How to upload a video in YouTube](#How-to-upload-a-video-in-YouTube)
 
