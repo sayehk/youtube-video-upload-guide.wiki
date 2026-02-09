@@ -5,13 +5,13 @@
 Read time:5-8 minutes
 
 # Table of content:
-[what is YouTube](what-is-YouTube)
+[what is YouTube](#what is YouTube)
 
-[How to upload a video in YouTube](How-to-upload-a-video-in-YouTube)
+[How to upload a video in YouTube](#How-to-upload-a-video-in-YouTube)
 
-[steps](steps)
+[steps](#steps)
 
-[reference](reference)
+[reference](#reference)
 
 ## what is YouTube?
 YouTube is a video-based platform that allows users to watch ,follow, like and share the videos for free. Here we going to figure out how to upload our videos in this platform.!
